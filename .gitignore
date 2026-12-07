@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.bak
+.venv/
+venv/
+.env
+
+# Dados locais / biometria
+/data/*
+!/data/.gitkeep
+/capturas/*
+!/capturas/.gitkeep
+!/capturas/registros/
+/capturas/registros/*
+!/capturas/registros/.gitkeep
+
+# Arquivos de banco locais
+*.db
+*.sqlite
+*.sqlite3
+*.sqbpro
+
+# IDE / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Pesos/cache baixados por bibliotecas
+*.h5
+*.weights
+*.onnx
