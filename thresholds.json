@@ -1,0 +1,10 @@
+{
+  "FaceNet": {
+    "threshold_medio": 1.0861242771148683,
+    "threshold_desvio": 0.0019049425189590055
+  },
+  "VGG-Face": {
+    "threshold_medio": 1.2625891327857972,
+    "threshold_desvio": 0.0015239644979400079
+  }
+}
